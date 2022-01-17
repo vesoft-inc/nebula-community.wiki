@@ -1,4 +1,4 @@
-**Regular MEETING TIME**: Wednesday 03:80 UTC
+**Regular MEETING TIME**: Wednesday 03:00 UTC
 
 This meeting is a bi-weekly gathering of users on Nebula Graph Community. We cover topics such as release planning and status, bugs, and other current topics worthy of real-time discussion.
 
