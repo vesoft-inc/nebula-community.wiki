@@ -4,6 +4,9 @@ This meeting is a bi-weekly gathering of users on Nebula Graph Community. We cov
 
 Anyone who would like to bring topics could put them on [![Docs](https://img.shields.io/badge/Etherpad-8CA1AF?style=for-the-badge&logo=Read+the+Docs&logoColor=white)](https://etherpad.opendev.org/p/nebula-community-meeting) and we will go through that during the meeting.
 
+> Note: The meeting will be in English, while optionally providing Chinese Caption For some Presentation.
+> 注：会议鼓励使用英语，但是大多数的演讲主题会提供中文字幕（Zoom的分享屏幕无字幕、摄像头视图有中文字幕）。
+
 ## Join the Meeting
 
 Join via: [![Zoom](https://img.shields.io/badge/Zoom-2D8CFF?style=for-the-badge&logo=zoom&logoColor=white)](https://us05web.zoom.us/j/89888172720?pwd=UEc2d3BhN24rbDQzY3dMTjVNSnZEUT09)
