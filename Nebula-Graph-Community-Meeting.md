@@ -9,7 +9,7 @@ Anyone who would like to bring topics could put them on [![Docs](https://img.shi
 
 ## Join the Meeting
 
-Join via: [![Zoom](https://img.shields.io/badge/Zoom-2D8CFF?style=for-the-badge&logo=zoom&logoColor=white)](https://us05web.zoom.us/j/89888172720?pwd=UEc2d3BhN24rbDQzY3dMTjVNSnZEUT09)
+Join via: [![Zoom](https://img.shields.io/badge/Zoom-2D8CFF?style=for-the-badge&logo=zoom&logoColor=white)](https://us02web.zoom.us/meeting/register/tZ0rcuypqDMvGdLuIm4VprTlx96wrEf062SH)
 
 Subscribe our: [![Google Calander](https://img.shields.io/badge/Calander-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://calendar.google.com/calendar/u/0?cid=Z29mbGttamM3ZTVlZ2hpazI2cmNlNXVnZThAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ)
 
