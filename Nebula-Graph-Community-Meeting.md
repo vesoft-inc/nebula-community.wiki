@@ -7,7 +7,7 @@ Anyone who would like to bring topics could put them on [![Docs](https://img.shi
 > Note: The meeting will be in English, while optionally providing Chinese Caption For some Presentation.
 > 注：会议鼓励使用英语，但是大多数的演讲主题会提供中文字幕（Zoom的分享屏幕无字幕、摄像头视图有中文字幕）。
 
-## Join the Meeting
+## Register and Join the Meeting
 
 Register Meeting via: [![Zoom](https://img.shields.io/badge/Zoom-2D8CFF?style=for-the-badge&logo=zoom&logoColor=white)](https://us02web.zoom.us/meeting/register/tZ0rcuypqDMvGdLuIm4VprTlx96wrEf062SH)
 
