@@ -15,4 +15,35 @@ Subscribe our: [![Google Calander](https://img.shields.io/badge/Calander-4285F4?
 
 Meeting Agenda: [![Docs](https://img.shields.io/badge/Etherpad-8CA1AF?style=for-the-badge&logo=Read+the+Docs&logoColor=white)](https://etherpad.opendev.org/p/nebula-community-meeting)
 
+## Way of Working
 
+```asciiarmor
+   ┌─────────┐             ┌─────────┐             ┌─────────┐
+   │         │             │         │             │         │
+...│ Meeting ├─────────────► Meeting ├─────────────► Meeting │...
+   │         │             │         │             │         │
+   └─────────┘             └─────────┘             └─────────┘
+
+        W4   │      W5     │    W6          W7         W8
+        │    │             │
+        │    └──────┬──────┘
+        │           │
+        │           ▼
+        │
+        │   # Between a meeting
+        │     - Prepare for topics in next meeting, fill in the etherpad
+        │     - Propose discussions in the etherpad/Slack
+        │     - Anything async communiated in Slack/GitHub/Forum
+        │
+        │
+        └──►# In a meeting
+              - Introduce new members
+              - Project heartbeats
+                  (PR,ISSUE,intresting threads in forum/GH discussion...)
+              - Ad-hoc topics
+                  (your proposal, idea, story, I made this...)
+              - Questions/Discussions in a sync way
+
+            # Anytime
+              - Learn from archived meeting videos/ text minutes
+```
