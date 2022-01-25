@@ -47,3 +47,7 @@ Meeting Agenda: [![Docs](https://img.shields.io/badge/Etherpad-8CA1AF?style=for-
             # Anytime
               - Learn from archived meeting videos/ text minutes
 ```
+
+## Past Meetings:
+
+👉🏻 https://github.com/vesoft-inc/nebula-community/wiki/Nebula-Graph-Community-Meeting-Archive
