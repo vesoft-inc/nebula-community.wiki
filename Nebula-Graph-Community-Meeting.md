@@ -33,13 +33,13 @@ Meeting Agenda: [![Docs](https://img.shields.io/badge/Etherpad-8CA1AF?style=for-
         │   # Between a meeting
         │     - Prepare for topics in next meeting, fill in the etherpad
         │     - Propose discussions in the etherpad/Slack
-        │     - Anything async communiated in Slack/GitHub/Forum
+        │     - Anything async communicated in Slack/GitHub/Forum
         │
         │
-        └──►# In a meeting
+        └──►# In a meeting(automatically recorded and archived in youtube)
               - Introduce new members
               - Project heartbeats
-                  (PR,ISSUE,intresting threads in forum/GH discussion...)
+                  (PR, ISSUE, intresting threads in forum/GH discussion...)
               - Ad-hoc topics
                   (your proposal, idea, story, I made this...)
               - Questions/Discussions in a sync way
