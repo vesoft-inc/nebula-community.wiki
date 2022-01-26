@@ -17,6 +17,8 @@ Meeting Agenda: [![Docs](https://img.shields.io/badge/Etherpad-8CA1AF?style=for-
 
 ## Way of Working
 
+> Introduced here: https://youtu.be/7IiPAJ66IZg?t=149
+
 ```asciiarmor
    ┌─────────┐             ┌─────────┐             ┌─────────┐
    │         │             │         │             │         │
