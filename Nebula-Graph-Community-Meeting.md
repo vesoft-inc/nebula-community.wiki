@@ -39,10 +39,10 @@ Meeting Agenda: [![Docs](https://img.shields.io/badge/Etherpad-8CA1AF?style=for-
         └──►# In a meeting(automatically recorded and archived in youtube)
               - Introduce new members
               - Project heartbeats
-                  (PR, ISSUE, intresting threads in forum/GH discussion...)
+                  (PR, ISSUE, interesting threads in forum/GH discussion...)
               - Ad-hoc topics
                   (your proposal, idea, story, I made this...)
-              - Questions/Discussions in a sync way
+              - Open floors for questions/discussions in a sync way
 
             # Anytime
               - Learn from archived meeting videos/ text minutes
