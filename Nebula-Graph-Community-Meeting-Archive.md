@@ -3,6 +3,14 @@
 -------------------------------
 ## 2022-02-08(UTC)
 
+### Participants:
+    - wey gu
+    - hera han
+    - jamie liu
+
+recording:
+    - https://youtu.be/hlNzrbqTcP4
+
 ### Project Heartbeat
 
 - `2.6.2` Core released 🚩[nebula/releases/tag/v2.6.2](https://github.com/vesoft-inc/nebula/releases/tag/v2.6.2)
