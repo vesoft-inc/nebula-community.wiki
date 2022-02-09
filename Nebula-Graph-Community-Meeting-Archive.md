@@ -1,5 +1,34 @@
 > Meeting Archive
 
+-------------------------------
+## 2022-02-08(UTC)
+
+### Project Heartbeat
+
+- `2.6.2` Core released 🚩[nebula/releases/tag/v2.6.2](https://github.com/vesoft-inc/nebula/releases/tag/v2.6.2)
+    - fixed memeory issue/CGROUPv2 issue/full-text index issue
+
+- Master Core
+  - Snowflake ID supported in `UUID()` [nebula/pull/3500](https://github.com/vesoft-inc/nebula/pull/3500)
+  - Single Server(standalone) Support [nebula/pull/3310](https://github.com/vesoft-inc/nebula/pull/3310)
+  - fixed a backup issue if after v2 -> v3 upgrade [nebula/pull/3855](https://github.com/vesoft-inc/nebula/pull/3855)
+
+- ⎈ K8s Operator [nebula-operator/pull/109](https://github.com/vesoft-inc/nebula-operator/pull/109)
+  - `unsatisfiableAction`, configuration for **POD Spread Constraint**
+
+- `3.1.0` project created: 📅 https://github.com/orgs/vesoft-inc/projects/28/views/6
+
+- nebula-agent v0.1.0 released [nebula-agent/releases/tag/v0.1.0](https://github.com/vesoft-inc/nebula-agent/releases/tag/v0.1.0)
+
+### Ad-hoc topic: Nebula Spark-Connector/Nebula-Algorithm in K8s
+
+- Arch. of Nebula Graph
+- How Nebula Services are landed in K8s
+- Service Discovery in Nebula
+- Nebula-Algorithm config explained
+- How-to & Hands-on 🏂🏻
+  - [wey-gu/nebula-operator-kind](https://github.com/wey-gu/nebula-operator-kind)
+    👉🏻 [#whats-next](https://github.com/wey-gu/nebula-operator-kind#whats-next)
 
 -------------------------------
 ## 2022-01-26(UTC)
