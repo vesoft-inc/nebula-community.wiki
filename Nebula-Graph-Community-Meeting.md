@@ -19,6 +19,8 @@ Subscribe our: [![Google Calander](https://img.shields.io/badge/Calander-4285F4?
 
 Meeting Agenda: [![Docs](https://img.shields.io/badge/Etherpad-8CA1AF?style=for-the-badge&logo=Read+the+Docs&logoColor=white)](https://etherpad.opendev.org/p/nebula-community-meeting)
 
+Slack Channel: [![Docs](https://img.shields.io/badge/Slack-4A154B?style=for-the-badge&logo=slack&logoColor=white)](https://nebulagraph.slack.com/archives/C02VDG9M7DK)
+
 ## Way of Working
 
 > Introduced here: https://youtu.be/7IiPAJ66IZg?t=149
