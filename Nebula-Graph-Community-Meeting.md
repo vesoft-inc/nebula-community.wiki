@@ -2,6 +2,7 @@
 
 👉🏻 https://github.com/vesoft-inc/nebula-community/wiki/Nebula-Graph-Community-Meeting-Archive
 
+----------------------
 **Regular MEETING TIME**: Wednesday 04:00 UTC (from 2022-Jan.26th)
 
 This meeting is a bi-weekly gathering of users on Nebula Graph Community. We cover topics such as release planning and status, bugs, and other current topics worthy of real-time discussion.
