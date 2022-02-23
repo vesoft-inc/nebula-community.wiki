@@ -1,6 +1,33 @@
 > Meeting Archive
 
 -------------------------------
+## 2022-02-23(UTC)
+
+### Participants:
+    - wey gu
+    - wei sheng
+
+recording:
+    - https://youtu.be/jDdbsntxoZA
+
+Project Heartbeat
+
+- 3.0 Released 🚩! https://nebula-graph.io/posts/nebula-graph-v3.0.0-release-note/
+
+- Master Core
+  - Prop pruner [nebula/pull/3750](https://github.com/vesoft-inc/nebula/pull/3750)
+  - `--disable_page_cache` [nebula/pull/3890](https://github.com/vesoft-inc/nebula/pull/3890/)
+  - GetProps LIMIT push down [nebula/pull/3839](https://github.com/vesoft-inc/nebula/pull/3839)
+
+- Spark-Connector and Algo(2.6.2)/Exchange(2.6.3)
+  - fixed address invalid when it's domain name
+
+- Nebula-Contrib
+  - php, .net, nodejs client moved here
+
+Topic: Nebula Graph Index Explained
+- 📚 https://www.siwei.io/en/nebula-index-explained/
+-------------------------------
 ## 2022-02-08(UTC)
 
 ### Participants:
