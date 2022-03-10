@@ -1,6 +1,33 @@
 > Meeting Archive
 
 -------------------------------
+## 2022-03-09(UTC)
+
+### Participants:
+    - wey gu
+    - lisa liu
+
+recording:
+    - https://youtu.be/y1M-8mW5YSs
+
+Project Heartbeat
+
+Interesting ISSUE: 
+- https://github.com/vesoft-inc/nebula/issues/3941 thread pool perf
+- https://github.com/vesoft-inc/nebula/issues/3940 multi-get rocksDB
+Surrounding Merged:
+- https://github.com/vesoft-inc/nebula-third-party/pull/37 arm build supported
+- https://github.com/vesoft-inc/nebula-operator/pull/117 Operator: Helm Auth supported
+Core Merged:
+- https://github.com/vesoft-inc/nebula/pull/3904 use one global lock in meta
+- https://github.com/vesoft-inc/nebula/pull/3896 permission for kill queries
+- https://github.com/vesoft-inc/nebula/pull/3913 auto_remove_invalid_space default true
+- https://github.com/vesoft-inc/nebula/pull/3839 https://github.com/vesoft-inc/nebula/issues/2533  GetProps supports Limit push down
+
+
+Ad-hoc: the workflow of contributing to nebula-graph core.
+
+-------------------------------
 ## 2022-02-23(UTC)
 
 ### Participants:
