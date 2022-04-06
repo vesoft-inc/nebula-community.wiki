@@ -1,6 +1,37 @@
 > Meeting Archive
 
 -------------------------------
+## 2022-03-23(UTC)
+
+### Participants:
+
+- @wey-gu
+- @porscheme
+
+📺 recording:
+    - https://youtu.be/<TBD>
+
+### 🚩 Project Heartbeat
+
+- #3993 Something error when the version of tag/edge schema is greater than 256
+- #3946, #4060 UDF progress
+- #4063 Query optimization summary based on cache experiment
+- #3771 persist learner info
+- #4030 refactor: use STL facilities instead of 3rd party libraries(Jun)
+
+- Feature:
+  - #3989 clear space
+
+- Others
+  - #3905 console in binary packages
+  - Nebula .net, Nebula jdbc with 3.0.0 supported
+
+
+### Ad-hoc topic
+
+How I use Knowledge Graph to help solve Chinese Wordle
+
+-------------------------------
 ## 2022-03-09(UTC)
 
 ### Participants:
