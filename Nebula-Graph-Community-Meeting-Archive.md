@@ -9,7 +9,7 @@
 - @porscheme
 
 📺 recording:
-    - https://youtu.be/<TBD>
+    - https://youtu.be/tJ4EVPelw38
 
 ### 🚩 Project Heartbeat
 
