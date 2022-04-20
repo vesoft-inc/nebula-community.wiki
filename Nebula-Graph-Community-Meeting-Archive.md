@@ -1,5 +1,26 @@
 > Meeting Archive
 
+## 2022-04-06(UTC)
+
+recording: https://youtu.be/P9NoHLRi85Q
+
+- Core
+	- https://github.com/vesoft-inc/nebula/pull/3997 support `match (v:player) where (v)-[:like]->() return v` now
+	- https://github.com/vesoft-inc/nebula/pull/3929 support `match (v)-->(v)` now
+	- https://github.com/vesoft-inc/nebula/pull/4067 support failed info in `SHOW JOB`
+	- More comments https://github.com/vesoft-inc/nebula/issues/3677
+	- Fixed version in docker image
+	- https://github.com/vesoft-inc/nebula/pull/4085 more information on `show job <>`
+	- https://github.com/vesoft-inc/nebula/pull/4088 , https://github.com/vesoft-inc/nebula/pull/4017 balance data
+	- https://github.com/vesoft-inc/nebula/pull/4100 notice in service status for not added hosts
+
+- Release of 3.0.2 with arm docker build
+
+- others
+	- nebula-operator supports v3.0+ now
+
+- Ad-hoc topic: Nebula on a Pi Board
+
 -------------------------------
 ## 2022-03-23(UTC)
 
