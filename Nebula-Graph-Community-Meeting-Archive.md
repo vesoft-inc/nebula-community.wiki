@@ -1,5 +1,7 @@
 > Meeting Archive
 
+** how to join: ** click the ZOOM to register, subscribe to the google calendar to be reminded in your email.
+
 ## 2022-05-04(UTC)
 
 https://youtu.be/-1X3pKVRk8U
