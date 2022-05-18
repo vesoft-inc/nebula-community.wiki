@@ -9,6 +9,19 @@
 [![Docs](https://img.shields.io/badge/Etherpad-8CA1AF?style=for-the-badge&logo=Read+the+Docs&logoColor=white)](https://etherpad.opendev.org/p/nebula-community-meeting)
 
 
+## 2022-05-18(UTC)
+
+https://youtu.be/VTJMhGoaQ-g
+
+### Topics
+
+- **Ad-hoc Topic**: Graph Data Generation
+- Open floors for a sync discussion/Q&A - 5 mins
+
+### Participants
+- wey gu
+
+
 ## 2022-05-04(UTC)
 
 https://youtu.be/-1X3pKVRk8U
