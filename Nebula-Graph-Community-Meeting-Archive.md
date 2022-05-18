@@ -1,5 +1,46 @@
 > Meeting Archive
 
+## 2022-05-04(UTC)
+
+https://youtu.be/-1X3pKVRk8U
+
+### Topics
+
+- **Ad-hoc Topic**: Nebula Graph 3.1.0 Overview
+- Open floors for a sync discussion/Q&A - 5 mins
+
+### Participants
+- wey gu
+- Tiago Peczenyj
+
+## 2022-04-20(UTC)
+
+https://youtu.be/o_-e0yqCxJE
+
+### Topics
+
+- Project heartbeats - 5 mins
+
+> - #4098 `RETURN extract(a.player.name, "\\w+")` by @wuxiaobai24
+>   - Extract the substring that matches the regular expression from the string
+> - #4095 Refactor FIND PATH:
+>   - reduced RAM usage of allPath & multiPairShortestPath
+>   - reduced data copying by integrating conjunct path into the path operator
+> - #4131 Disk fault recovery improved with multiple data path awareness
+> - #4129 Single server now supports auto adding hosts
+> - #4146 Optimizer refactor:
+>   - now only release symbols of top layer nodes in all matched nodes
+> - #4162 PATH optimizer refactored:
+>   - redundant path removed, time complexity reduced
+
+- **Ad-hoc Topic**: Spark on Nebula Graph - 10 mins
+- Open floors for a sync discussion/Q&A - 5 mins
+
+### Participants
+- wey gu
+
+
+
 ## 2022-04-06(UTC)
 
 recording: https://youtu.be/P9NoHLRi85Q
