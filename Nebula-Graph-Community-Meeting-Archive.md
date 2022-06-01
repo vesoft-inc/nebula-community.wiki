@@ -1,6 +1,6 @@
 > Meeting Archive
 
-** how to join: ** click the ZOOM to register, and subscribe to the google calendar to be reminded in your email.
+**how to join:** click the ZOOM to register, and subscribe to the google calendar to be reminded in your email.
 
 [![Zoom](https://img.shields.io/badge/Zoom-2D8CFF?style=for-the-badge&logo=zoom&logoColor=white)](https://us02web.zoom.us/meeting/register/tZ0rcuypqDMvGdLuIm4VprTlx96wrEf062SH)
 
