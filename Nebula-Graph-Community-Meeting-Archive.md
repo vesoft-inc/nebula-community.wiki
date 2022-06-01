@@ -11,7 +11,7 @@
 
 ## 2022-06-01(UTC)
 
-https://youtu.be/[YlQ2NhMn4Yw](https://youtu.be/YlQ2NhMn4Yw)
+https://youtu.be/YlQ2NhMn4Yw
 
 ### Topics
 
