@@ -9,6 +9,42 @@
 [![Docs](https://img.shields.io/badge/Etherpad-8CA1AF?style=for-the-badge&logo=Read+the+Docs&logoColor=white)](https://etherpad.opendev.org/p/nebula-community-meeting)
 
 
+## 2022-06-15(UTC)
+
+Recording: https://youtu.be/Ygn69cn0EIA
+
+
+### Participants
+- Lindsay Liu
+- Zhong Tian
+- wey gu
+- Eric Laquer
+- Marco the handsome dog
+
+# Topic: Introducing a reference solution for Data Lineage
+
+# Project Heartbeats
+
+- Core
+  - Shortest path optimization #4071
+  - Opt: retrieving input/Variable property from index instead of property name #4174
+  - More config added with meaningful default values #4310
+  - MATCH
+    - Move input rows of Join based on lifetime analysis #4186
+    - rule: removed useless project #4157
+    - Stop scan edge opt when build path #4053
+    - Push vFilter down #4260
+    - Push eFilter down #4270
+  - `tuned` Profile #4255
+
+- Nebula-Agent
+  - Support incremental backup https://github.com/vesoft-inc/nebula-agent/pull/16
+- Nebula-NodeJS
+  - Sew release v3.0.1 with v3 supported by @wujjp & @wey-gu
+  - CI Publish/UT added by @wujjp
+- Nebula-Exchange
+  - incorrect partition id in SST https://github.com/vesoft-inc/nebula-exchange/pull/82
+
 ## 2022-06-01(UTC)
 
 https://youtu.be/YlQ2NhMn4Yw
