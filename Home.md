@@ -1,2 +1,2 @@
-- [Community Meeting](https://github.com/vesoft-inc/nebula-community/wiki/Nebula-Graph-Community-Meeting)
-- [Community Meeting Archive](https://github.com/vesoft-inc/nebula-community/wiki/Nebula-Graph-Community-Meeting-Archive)
+- [Community Meetup](https://github.com/vesoft-inc/nebula-community/wiki/Nebula-Graph-Community-Meetup)
+- [Community Meetup Archive](https://github.com/vesoft-inc/nebula-community/wiki/Nebula-Graph-Community-Meeting-Archive)
