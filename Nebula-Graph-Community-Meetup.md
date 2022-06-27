@@ -5,7 +5,7 @@
 ----------------------
 **Regular MEETING TIME**: Wednesday 13:30 UTC (from 2022-Jan.26th)
 
-This meeting is a weekly gathering of users on Nebula Graph Community. We cover topics such as release planning and status, bugs, and other current topics worthy of real-time discussion.
+This meeting is a monthly gathering of users on Nebula Graph Community. We cover topics such as release planning and status, bugs, and other current topics worthy of real-time discussion.
 
 Anyone who would like to bring topics could put them on [![Docs](https://img.shields.io/badge/Etherpad-8CA1AF?style=for-the-badge&logo=Read+the+Docs&logoColor=white)](https://etherpad.opendev.org/p/nebula-community-meeting) and we will go through that during the meeting.
 
