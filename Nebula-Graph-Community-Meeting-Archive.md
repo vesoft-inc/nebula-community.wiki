@@ -8,6 +8,19 @@
 
 [![Docs](https://img.shields.io/badge/Etherpad-8CA1AF?style=for-the-badge&logo=Read+the+Docs&logoColor=white)](https://etherpad.opendev.org/p/nebula-community-meeting)
 
+## 2022-08-10
+
+Recording: 
+
+# Topic: How we NebulaGraph do Test.
+
+
+## 2022-07
+
+Recording: https://youtu.be/-DAY5sQ_YOc
+
+# Topic: NebulaGraph Cache Introduced, Now and Future
+
 
 ## 2022-06-15(UTC)
 
