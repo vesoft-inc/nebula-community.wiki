@@ -25,5 +25,5 @@ To win #NebulaGraph SWAGs in extra at #Hackertoberfest!
 
 ## Task Entry
 
-- [tasks?org:vesoft-inc](https://github.com/orgs/vesoft-inc/projects/84/views/1)
-- [tasks?org:nebula-contrib](https://github.com/orgs/nebula-contrib/projects/1/views/1)
+- [tasks?org:vesoft-inc](https://github.com/orgs/vesoft-inc/projects/84/views/1) (More tasks being added)
+- [tasks?org:nebula-contrib](https://github.com/orgs/nebula-contrib/projects/1/views/1) (Under construction)
