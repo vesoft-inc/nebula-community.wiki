@@ -1,3 +1,5 @@
+> Join #HACKTOBERFEST2023 Kick-Off Streaming Event [here](https://www.illacloud.com/hacktoberfest2023) partnered with @iLLACloud
+
 ## Participate
 
 Here’s what you need to know to participate and complete Hacktoberfest:
