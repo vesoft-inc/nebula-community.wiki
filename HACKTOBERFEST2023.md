@@ -1,4 +1,4 @@
-PARTICIPATING IN HACKTOBERFEST
+## Participate
 
 Here’s what you need to know to participate and complete Hacktoberfest:
 
@@ -7,6 +7,8 @@ Here’s what you need to know to participate and complete Hacktoberfest:
 - Project maintainers must accept your pull/merge requests for them to count toward your total
 - The first 50,000 participants to have their first PR/MR accepted will have a tree planted in their name through Tree Nation
 - Participants with four pull/merge requests accepted between October 1 and October 31 will receive a unique digital reward
+
+## #NebulaGraph SWAGs
 
 To win #NebulaGraph SWAGs in extra at #Hackertoberfest!
 
@@ -18,3 +20,8 @@ To win #NebulaGraph SWAGs in extra at #Hackertoberfest!
 
 - NebulaGraph Hacktoberfest MVP 2023
   - Participants with 5 pull requests accepted within vesoft-inc or nebula-contrib github org between October 1 and October 31 will receive a digital certificate of the Active Contributor
+
+## Task Entry
+
+- [tasks?org:vesoft-inc](https://github.com/orgs/vesoft-inc/projects/84/views/1)
+- [tasks?org:nebula-contrib](https://github.com/orgs/nebula-contrib/projects/1/views/1)
