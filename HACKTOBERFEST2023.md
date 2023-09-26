@@ -11,7 +11,7 @@ Here’s what you need to know to participate and complete Hacktoberfest:
 - The first 50,000 participants to have their first PR/MR accepted will have a tree planted in their name through Tree Nation
 - Participants with four pull/merge requests accepted between October 1 and October 31 will receive a unique digital reward
 
-## **NebulaGraph** SWAGs
+## Win **NebulaGraph** SWAGs
 
 To win #NebulaGraph SWAGs in extra at #Hackertoberfest!
 
@@ -29,6 +29,7 @@ To win #NebulaGraph SWAGs in extra at #Hackertoberfest!
 - NebulaGraph Hacktoberfest MVP 2023
   - Participants with **5 pull requests** accepted within vesoft-inc or nebula-contrib github org between October 1 and October 31 will receive **a digital badge of the NebulaGraph Hacktoberfest MVP 2023** and the **NebulaGraph SWAG package**.
 
+### **NebulaGraph** SWAGs For MVP
 
 <table>
   <tr>
