@@ -1,16 +1,17 @@
+> Shorten-URL of this WIKI: [bit.ly/hack-nebula](bit.ly/hack-nebula)
 > Join #HACKTOBERFEST2023 Kick-Off Streaming Event [here](https://www.illacloud.com/hacktoberfest2023) partnered with @iLLACloud
 
 ## Participate
 
 Here’s what you need to know to participate and complete Hacktoberfest:
 
-- Register @Hackertoberfest anytime between September 26 and October 31 
+- Register [@hacktoberfest](https://hacktoberfest.com/participation/) anytime between September 26 and October 31 
 - Pull requests can be made in any GitHub or GitLab hosted project that’s participating in Hacktoberfest (look for the “hacktoberfest” topic)
 - Project maintainers must accept your pull/merge requests for them to count toward your total
 - The first 50,000 participants to have their first PR/MR accepted will have a tree planted in their name through Tree Nation
 - Participants with four pull/merge requests accepted between October 1 and October 31 will receive a unique digital reward
 
-## #NebulaGraph SWAGs
+## **NebulaGraph** SWAGs
 
 To win #NebulaGraph SWAGs in extra at #Hackertoberfest!
 
