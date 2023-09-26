@@ -22,7 +22,7 @@ To win #NebulaGraph SWAGs in extra at #Hackertoberfest!
   - Participants with 3 pull requests accepted within vesoft-inc or nebula-contrib github org between October 1 and October 31 will receive a digital certificate of the Active Contributor
 
 - NebulaGraph Hacktoberfest MVP 2023
-  - Participants with 5 pull requests accepted within vesoft-inc or nebula-contrib github org between October 1 and October 31 will receive a digital certificate of the Active Contributor
+  - Participants with 5 pull requests accepted within vesoft-inc or nebula-contrib github org between October 1 and October 31 will receive a digital certificate of the NebulaGraph Hacktoberfest MVP 2023 and the NebulaGraph SWAG package.
 
 ## Task Entry
 
