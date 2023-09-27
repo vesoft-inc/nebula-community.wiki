@@ -3,6 +3,8 @@
 
 ## Steps
 
+[中文介绍](https://discuss.nebula-graph.com.cn/t/topic/14075)
+
 - Register via [![Hacktoberfest](https://img.shields.io/badge/Hacktoberfest_Register-2023-orange.svg)](https://hacktoberfest.com/auth/)
 - Pick tasks from [tasks?org:vesoft-inc](https://github.com/orgs/vesoft-inc/projects/84/views/1) or [tasks?org:nebula-contrib](https://github.com/orgs/nebula-contrib/projects/1/views/1)
 - Merge and close tasks between October 1 and October 31
