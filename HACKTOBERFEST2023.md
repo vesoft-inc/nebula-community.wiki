@@ -1,4 +1,4 @@
-> Shorten-URL of this WIKI: [bit.ly/hack-nebula](bit.ly/hack-nebula)
+> Shorten-URL of this WIKI: [bit.ly/hack-nebula](https://bit.ly/hack-nebula)
 > Join #HACKTOBERFEST2023 Kick-Off Streaming Event [here](https://www.illacloud.com/hacktoberfest2023) partnered with @iLLACloud
 
 ## Steps
