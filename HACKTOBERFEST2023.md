@@ -1,11 +1,19 @@
 > Shorten-URL of this WIKI: [bit.ly/hack-nebula](bit.ly/hack-nebula)
 > Join #HACKTOBERFEST2023 Kick-Off Streaming Event [here](https://www.illacloud.com/hacktoberfest2023) partnered with @iLLACloud
 
+## Steps
+
+- Register via [![Hacktoberfest](https://img.shields.io/badge/Hacktoberfest_Register-2023-orange.svg)](https://hacktoberfest.com/auth/)
+- Pick tasks from [tasks?org:vesoft-inc](https://github.com/orgs/vesoft-inc/projects/84/views/1) or [tasks?org:nebula-contrib](https://github.com/orgs/nebula-contrib/projects/1/views/1)
+- Merge and close tasks between October 1 and October 31
+
+
 ## Participate
 
 Here’s what you need to know to participate and complete Hacktoberfest:
 
-- Register [@hacktoberfest](https://hacktoberfest.com/participation/) anytime between September 26 and October 31 
+- Register [@hacktoberfest](https://hacktoberfest.com/participation/) anytime between September 26 and October 31 👉 [![Hacktoberfest](https://img.shields.io/badge/Hacktoberfest_Register-2023-orange.svg)](https://hacktoberfest.com/auth/)
+
 - Pull requests can be made in any GitHub or GitLab hosted project that’s participating in Hacktoberfest (look for the “hacktoberfest” topic)
 - Project maintainers must accept your pull/merge requests for them to count toward your total
 - The first 50,000 participants to have their first PR/MR accepted will have a tree planted in their name through Tree Nation
@@ -38,7 +46,7 @@ To win #NebulaGraph SWAGs in extra at #Hackertoberfest!
 </table>
 
 
-## Task Entry
+## NebulaGraph Tasks
 
 - [tasks?org:vesoft-inc](https://github.com/orgs/vesoft-inc/projects/84/views/1) (More tasks being added)
 - [tasks?org:nebula-contrib](https://github.com/orgs/nebula-contrib/projects/1/views/1) (Under construction)
