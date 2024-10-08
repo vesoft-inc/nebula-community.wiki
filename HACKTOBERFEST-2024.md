@@ -25,7 +25,7 @@ Here’s what you need to know to participate and complete Hacktoberfest:
 
 To win #NebulaGraph SWAGs in extra at #Hackertoberfest!
 
-| ![contributor](https://github.com/vesoft-inc/nebula-community/blob/master/activity/developer-activities/hacktoberfest2024contrib.png) | ![active-contributor](https://github.com/vesoft-inc/nebula-community/blob/master/activity/developer-activities/hacktoberfest2024.png) | ![mvp](https://github.com/vesoft-inc/nebula-community/blob/master/activity/developer-activities/hacktoberfest2024mvp.png) |
+| ![contributor](https://github.com/vesoft-inc/nebula-community/blob/master/activity/developer-activities/hacktoberfest2024contrib.jpg) | ![active-contributor](https://github.com/vesoft-inc/nebula-community/blob/master/activity/developer-activities/hacktoberfest2024.jpg) | ![mvp](https://github.com/vesoft-inc/nebula-community/blob/master/activity/developer-activities/hacktoberfest2024mvp.jpg) |
 |:-------------------------------------------------:|:-----------------------------------------------:|:-------------------------------------------:|
 | *NebulaGraph Contributor*                                   | *Active Contributor 2024*                             | *NebulaGraph Hacktoberfest MVP 2024*                                       |
 
