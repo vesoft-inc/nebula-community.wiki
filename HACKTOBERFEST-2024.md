@@ -3,7 +3,7 @@
 
 ## Steps
 
-[中文介绍](https://discuss.nebula-graph.com.cn/t/topic/xxx)
+[中文介绍](https://discuss.nebula-graph.com.cn/t/topic/16099)
 
 - Register via [![Hacktoberfest](https://img.shields.io/badge/Hacktoberfest-Register-orange.svg)](https://hacktoberfest.com/auth/)
 - Pick tasks from [tasks?org:vesoft-inc](https://github.com/orgs/vesoft-inc/projects/98/views/1) or [tasks?org:nebula-contrib](https://github.com/orgs/nebula-contrib/projects/2/views/1)
